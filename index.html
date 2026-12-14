@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1f33">
+  <title>Экономическая теория — квиз</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="board-body">
+  <main class="board-shell">
+    <header class="board-header">
+      <div class="brand"><span class="brand-mark">Э</span><span>ЭКОНОМИЧЕСКИЙ КВИЗ</span></div>
+      <div class="connection"><span id="connection-dot" class="connection-dot"></span><span id="connection-text">Подключение…</span></div>
+    </header>
+
+    <section class="board-hero">
+      <p class="eyebrow">12 блоков · 36 вопросов · 90 секунд на блок</p>
+      <h1>Экономическая теория</h1>
+      <p>Проверьте свои знания и попадите в пятёрку лидеров</p>
+    </section>
+
+    <nav class="board-actions" aria-label="Режимы отображения">
+      <button id="qr-button" class="board-action" type="button"><span class="action-icon">▦</span><span><strong>Показать QR-код</strong><small>Вход для участников</small></span></button>
+      <button id="rating-button" class="board-action" type="button"><span class="action-icon">★</span><span><strong>Показать рейтинг</strong><small>Топ-5 в реальном времени</small></span></button>
+    </nav>
+
+    <section id="board-panel" class="board-panel" aria-live="polite">
+      <div class="welcome-screen">
+        <span class="welcome-symbol">?</span>
+        <h2>Готовы начать?</h2>
+        <p>Откройте QR-код, чтобы участники могли присоединиться.<br>После регистрации включите рейтинг на этом экране.</p>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/board.js"></script>
+</body>
+</html>

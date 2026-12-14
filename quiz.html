@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1f33">
+  <title>Участие в квизе — Экономическая теория</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="quiz-body">
+  <main class="quiz-shell">
+    <header class="quiz-brand"><span class="brand-mark">Э</span><span>ЭКОНОМИЧЕСКИЙ КВИЗ</span></header>
+
+    <section id="join-view" class="join-card">
+      <p class="eyebrow">Экономическая теория</p>
+      <h1>Войдите в квиз</h1>
+      <p class="join-description">12 блоков по 3 вопроса. На каждый блок — 90 секунд. Проходите в своём темпе.</p>
+      <form id="join-form">
+        <label>Фамилия<input name="lastName" autocomplete="family-name" maxlength="60" required placeholder="Иванова"></label>
+        <label>Имя<input name="firstName" autocomplete="given-name" maxlength="60" required placeholder="Мария"></label>
+        <label>Группа<input name="groupName" autocomplete="organization" maxlength="40" required placeholder="ЭК-101"></label>
+        <p id="join-error" class="form-error" role="alert"></p>
+        <button class="primary-button" type="submit">Начать квиз</button>
+      </form>
+      <p class="timer-notice">Таймер первого блока запустится сразу после входа. Вернуться к сохранённым блокам нельзя.</p>
+    </section>
+
+    <section id="game-view" class="game-view" hidden>
+      <div class="game-topline"><span id="participant-name"></span><span id="block-progress"></span></div>
+      <div class="progress-track"><div id="progress-bar"></div></div>
+      <div class="block-header"><div><p class="eyebrow">Текущий блок</p><h1 id="block-title"></h1></div><div id="timer" class="timer">01:30</div></div>
+      <form id="answers-form">
+        <div id="questions"></div>
+        <p id="game-error" class="form-error" role="alert"></p>
+        <button id="save-button" class="primary-button save-button" type="submit" disabled>Сохранить ответы и завершить блок</button>
+        <p class="save-hint">Кнопка станет доступной после ответа на все три вопроса</p>
+      </form>
+    </section>
+
+    <section id="between-view" class="status-card" hidden>
+      <div class="status-icon">✓</div>
+      <p class="eyebrow">Блок завершён</p>
+      <h1>Ответы сохранены</h1>
+      <p id="between-text"></p>
+      <button id="next-button" class="primary-button" type="button">Перейти к следующему блоку</button>
+      <p class="timer-notice">У следующего блока начнутся новые 90 секунд.</p>
+    </section>
+
+    <section id="finished-view" class="status-card" hidden>
+      <div class="status-icon">★</div>
+      <p class="eyebrow">Все блоки пройдены</p>
+      <h1>Квиз завершён!</h1>
+      <p id="final-result" class="final-result"></p>
+      <p>Следите за итоговым рейтингом на общем экране.</p>
+    </section>
+
+    <section id="loading-view" class="status-card" hidden>
+      <div class="spinner"></div><p>Загружаем ваше прохождение…</p>
+    </section>
+  </main>
+  <script type="module" src="/quiz.js"></script>
+</body>
+</html>

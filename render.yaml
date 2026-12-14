@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: economic-theory-quiz
+    runtime: node
+    plan: starter
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_PATH
+        value: /var/data/quiz.db
+    disk:
+      name: quiz-data
+      mountPath: /var/data
+      sizeGB: 1
